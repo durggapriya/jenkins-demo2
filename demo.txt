@@ -1,4 +1,4 @@
-Welcome to Jenkins and GitHub Integration.
+Welcome to GitHub Integration.
 
 This source code is stored in GitHub.
 Jenkins will retrieve this file during the build process.
